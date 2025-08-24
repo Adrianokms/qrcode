@@ -1,0 +1,12 @@
+### Maven
+target/
+.mvn/wrapper/
+!/.mvn/wrapper/maven-wrapper.jar
+### IDE
+.idea/
+.vscode/
+*.iml
+.DS_Store
+### OS
+.git/
+.gitignore
